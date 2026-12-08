@@ -4,7 +4,7 @@
 
 ### Desenvolvedor Backend em formação
 
-`Java` · `Spring Boot` · `Node.js` · `APIs REST` · `Bancos de dados`
+`Java` · `Spring Boot` · `TypeScript` · `Node.js` · `APIs REST` · `Bancos de dados`
 
 ![Localização](https://img.shields.io/badge/São_Paulo-Brasil-334155?style=flat-square&logo=googlemaps&logoColor=white)
 ![Disponibilidade](https://img.shields.io/badge/Disponível_para-estágio-16A34A?style=flat-square)
@@ -19,7 +19,7 @@
 
 Sou estudante de **Engenharia de Software na FIAP** e técnico em Informática pelo **SENAC**, com foco em desenvolvimento backend.
 
-Tenho direcionado meus estudos para a criação de **APIs REST**, implementação de **regras de negócio**, autenticação, integrações e persistência de dados. Desenvolvo projetos com **Java e Spring Boot** e também com **Node.js, Express e MongoDB**.
+Tenho direcionado meus estudos para a criação de **APIs REST**, implementação de **regras de negócio**, autenticação, integrações e persistência de dados. Desenvolvo projetos com **Java e Spring Boot** e também com **Node.js, Express e MongoDB**. No PayGen, aplico **Next.js, TypeScript, PostgreSQL e Prisma** para integrar interface, autenticação e regras de negócio.
 
 Gosto de entender como as aplicações funcionam, investigar erros e transformar problemas em soluções bem estruturadas. Atualmente, procuro minha primeira oportunidade de **estágio como desenvolvedor backend**, na qual eu possa contribuir com o time, aprender com profissionais experientes e continuar fortalecendo minha base técnica.
 
@@ -47,10 +47,13 @@ Gosto de entender como as aplicações funcionam, investigar erros e transformar
 ![Mongoose](https://img.shields.io/badge/Mongoose-1f2328?style=flat-square&logo=mongoose&logoColor=F04D35)
 ![JWT](https://img.shields.io/badge/JWT-1f2328?style=flat-square&logo=jsonwebtokens&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-1f2328?style=flat-square&logo=fastapi&logoColor=009688)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1f2328?style=flat-square&logo=postgresql&logoColor=4169E1)
+![Prisma](https://img.shields.io/badge/Prisma-1f2328?style=flat-square&logo=prisma&logoColor=white)
 
 ### Conhecimentos em frontend
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=3178C6)
 ![React](https://img.shields.io/badge/React-1f2328?style=flat-square&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-1f2328?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-1f2328?style=flat-square&logo=css3&logoColor=1572B6)
@@ -66,6 +69,27 @@ Gosto de entender como as aplicações funcionam, investigar erros e transformar
 
 ## Projetos em destaque
 
+### 💳 PayGen
+
+Tudo começou com uma pergunta: **como organizar melhor as contas e faturas?** Dessa necessidade nasceu o PayGen, um sistema de contas a pagar que reúne vencimentos, pagamentos e comprovantes em um só lugar.
+
+- Painel mensal com valores pagos, pendentes e em atraso
+- Cadastro de contas e pagamentos recorrentes
+- Anexos de comprovantes, busca e filtros
+- Controle de acesso por perfil e histórico de alterações
+- Detecção de conflitos em edições simultâneas
+- Interface responsiva, temas claro e escuro e suporte a três idiomas
+
+**Tecnologias:** Next.js, React, TypeScript, PostgreSQL, Prisma e Auth.js.
+
+![Painel atual do PayGen em modo escuro, com dados de demonstração](assets/paygen-painel.jpg)
+
+*Captura da demonstração em 8 de dezembro de 2026. O código-fonte permanece privado.*
+
+[![Ver projeto](https://img.shields.io/badge/Ver_projeto-00A86B?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mattsoares-portfolio.vercel.app/#paygen)
+
+---
+
 ### 🦷 Clínica OdontoVida
 
 Sistema full stack para gestão de uma clínica odontológica fictícia, desenvolvido como projeto de estudo e portfólio.
@@ -79,7 +103,7 @@ Sistema full stack para gestão de uma clínica odontológica fictícia, desenvo
 
 **Tecnologias:** React, Vite, styled-components, Axios, Node.js, Express, MongoDB, Mongoose e JWT.
 
-[![Ver repositório](https://img.shields.io/badge/Ver_repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MattSoares/clinica-odontovida-api)
+[![Ver repositório](https://img.shields.io/badge/Ver_repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MattSoares/Clinica-OdontoVida-Fullstack)
 
 ---
 
@@ -102,7 +126,7 @@ Projeto desenvolvido em equipe com a **Null Squad**.
 ## Em evolução constante
 
 - **Java e Spring Boot:** desenvolvimento de APIs e organização em camadas
-- **SQL:** modelagem, consultas e persistência de dados
+- **SQL e PostgreSQL:** modelagem, consultas e persistência de dados
 - **Testes automatizados:** qualidade e confiabilidade do código
 - **Segurança de APIs:** autenticação, autorização e boas práticas
 - **Arquitetura de software:** criação de aplicações escaláveis e fáceis de manter
